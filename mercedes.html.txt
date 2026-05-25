@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz — AutoWiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Auto<span>Wiki</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="bmw.html">BMW</a>
+            <a href="audi.html">Audi</a>
+            <a href="mercedes.html" class="active">Mercedes</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="card" style="text-align: left;">
+            <span style="color: #ff8400; font-weight: bold; text-transform: uppercase;">Lux și Inovație [cite: 19]</span>
+            <h1 style="font-size: 40px; margin-bottom: 20px;">Mercedes-Benz [cite: 19]</h1>
+            <p>Mercedes-Benz este creditat cu invenția primului automobil pe benzină în 1886. [cite: 20] Steaua în trei colțuri reprezintă standardul suprem de lux și confort. [cite: 20]</p>
+            <h3 style="margin-top: 30px; color: #ff8400;">Modele Populare: [cite: 21]</h3>
+            <ul>
+                <li><strong>Mercedes C-Class:</strong> Lux în format compact. [cite: 21]</li>
+                <li><strong>Mercedes E-Class:</strong> Durabilitate și eleganță. [cite: 21]</li>
+                <li><strong>Mercedes S-Class:</strong> "Cea mai bună mașină din lume". [cite: 21]</li>
+                <li><strong>Mercedes G-Class:</strong> Off-roader legendar. [cite: 22]</li>
+            </ul>
+            <a href="index.html" class="btn">← Înapoi la Acasă</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

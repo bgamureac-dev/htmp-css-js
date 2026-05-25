@@ -1,0 +1,70 @@
+* { margin: 0; padding: 0; box-sizing: border-box; } [cite: 23, 24]
+
+body {
+    background-color: #0a1a2f;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    line-height: 1.6; [cite: 24]
+}
+
+header {
+    background: rgba(10, 26, 47, 0.95);
+    border-bottom: 2px solid #ff8400;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100; [cite: 25, 26]
+}
+
+.logo { font-size: 30px; font-weight: 800; text-transform: uppercase; } [cite: 27]
+.logo span { color: #ff8400; } [cite: 27, 28]
+
+nav a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 600;
+    transition: 0.3s; [cite: 28]
+}
+
+nav a:hover, nav a.active { color: #ff8400; } [cite: 29]
+
+.container { max-width: 1200px; margin: 50px auto; padding: 0 20px; } [cite: 30]
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; [cite: 32]
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 25px;
+    padding: 30px;
+    transition: all 0.4s ease; [cite: 33, 34]
+}
+
+.card:hover { border-color: #ff8400; transform: translateY(-10px); } [cite: 34, 35]
+
+.btn {
+    display: inline-block;
+    background: #ff8400;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 20px; [cite: 36, 37]
+}
+
+ul li {
+    background: rgba(255, 132, 0, 0.1);
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #ff8400; [cite: 39, 40]
+}

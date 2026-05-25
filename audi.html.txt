@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audi — AutoWiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Auto<span>Wiki</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="bmw.html">BMW</a>
+            <a href="audi.html" class="active">Audi</a>
+            <a href="mercedes.html">Mercedes</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="card" style="text-align: left;">
+            <span style="color: #ff8400; font-weight: bold; text-transform: uppercase;">Tehnologie prin Progres [cite: 7]</span>
+            <h1 style="font-size: 40px; margin-bottom: 20px;">Audi AG [cite: 7]</h1>
+            <p>Audi face parte din grupul Volkswagen și este recunoscut pentru sloganul <strong>"Vorsprung durch Technik"</strong>. [cite: 8] Brandul este pionier în utilizarea tracțiunii integrale (Quattro). [cite: 9]</p>
+            <h3 style="margin-top: 30px; color: #ff8400;">Modele Populare: [cite: 9]</h3>
+            <ul>
+                <li><strong>Audi A4:</strong> Sedan rafinat cu interior digital. [cite: 9]</li>
+                <li><strong>Audi A6:</strong> Confort acustic excepțional. [cite: 10]</li>
+                <li><strong>Audi Q7:</strong> SUV cu tehnologie Quattro avansată. [cite: 10]</li>
+                <li><strong>Audi R8:</strong> Super-mașină cu motor V10. [cite: 10]</li>
+            </ul>
+            <a href="index.html" class="btn">← Înapoi la Acasă</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

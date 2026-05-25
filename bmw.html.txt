@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW — AutoWiki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Auto<span>Wiki</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="bmw.html" class="active">BMW</a>
+            <a href="audi.html">Audi</a>
+            <a href="mercedes.html">Mercedes</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="card" style="text-align: left;">
+            <span style="color: #ff8400; font-weight: bold; text-transform: uppercase;">Performanță Bavareză [cite: 2]</span>
+            <h1 style="font-size: 40px; margin-bottom: 20px;">BMW (Bayerische Motoren Werke) [cite: 2]</h1>
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1000" alt="BMW" style="width: 100%; border-radius: 20px; margin-bottom: 30px;">
+            <p>Fondată în 1916, BMW a început ca producător de motoare de avioane, evoluând ulterior într-unul dintre cei mai respectați constructori de mașini premium din lume. [cite: 3]</p>
+            <h3 style="margin-top: 30px; color: #ff8400;">Modele Populare: [cite: 4]</h3>
+            <ul>
+                <li><strong>BMW Seria 3:</strong> Etalonul sedanurilor sportive compacte. [cite: 4]</li>
+                <li><strong>BMW Seria 5:</strong> Mix-ul ideal între confortul de lux și dinamism. [cite: 4]</li>
+                <li><strong>BMW X5:</strong> SUV cu manevrabilitate de sedan. [cite: 4]</li>
+                <li><strong>BMW M3:</strong> Legenda diviziei Motorsport. [cite: 5]</li>
+            </ul>
+            <a href="index.html" class="btn">← Înapoi la Acasă</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

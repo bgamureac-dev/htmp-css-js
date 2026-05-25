@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>AutoWiki — Universul Auto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Auto<span>Wiki</span></div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="bmw.html">BMW</a>
+            <a href="audi.html">Audi</a>
+            <a href="mercedes.html">Mercedes</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h1>Descoperă Performanța <span>Auto</span></h1>
+            <p>Cele mai prestigioase branduri auto, toate într-un singur loc. [cite: 13]</p>
+        </section>
+
+        <div class="card-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500" alt="BMW">
+                <h2>BMW</h2>
+                <p>Plăcerea de a conduce și inginerie sportivă de top. [cite: 14]</p>
+                <a href="bmw.html" class="btn">Vezi Detalii</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1606152421802-db97b9c7a11b?w=500" alt="Audi">
+                <h2>Audi</h2>
+                <p>Vorsprung durch Technik. Inovație și tracțiune integrală. [cite: 15, 16]</p>
+                <a href="audi.html" class="btn">Vezi Detalii</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500" alt="Mercedes">
+                <h2>Mercedes</h2>
+                <p>Luxul suprem și siguranța fără compromisuri. [cite: 17]</p>
+                <a href="mercedes.html" class="btn">Vezi Detalii</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>AutoWiki © 2026 — Pasiune pentru Automobile</footer>
+    <script src="script.js"></script>
+</body>
+</html>
